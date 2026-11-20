@@ -14,7 +14,7 @@ Worker Nodes are responsible for running the containers that form your applicati
 
 ## A Kubernetes cluster is composed of two separate planes:
 
-Kubernetes control plane—manages Kubernetes clusters and the workloads running on them. Include components like the API Server, etcd, Scheduler, and Controller Manager.
+Kubernetes control plane — manages Kubernetes clusters and the workloads running on them. Include components like the API Server, etcd, Scheduler, and Controller Manager.
 Kubernetes Workernode that can run containerized workloads. Each node is managed by the kubelet, an agent that receives commands from the control plane. --
 
 ==============================================================
